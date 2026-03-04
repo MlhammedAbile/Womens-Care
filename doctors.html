@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <title>Doctors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🌸 WomenCare</h2>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <ul id="navLinks">
+        <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+        <li><a href="about.html" onclick="closeMenu()">About</a></li>
+        <li><a href="awareness.html" onclick="closeMenu()">Awareness</a></li>
+        <li><a href="doctors.html" onclick="closeMenu()">Doctors</a></li>
+        <li><a href="contact.php" onclick="closeMenu()">Contact</a></li>
+        <li><a href="faq.html" onclick="closeMenu()">FAQ</a></li>
+    </ul>
+</nav>
+<button onclick="goBack()">⬅ Go Back</button>
+<<section class="section">
+    <h2>Our Specialists</h2>
+
+    <div class="glass-card">
+        <h3>Dr. Priya Sharma</h3>
+        <p>Gynecologist</p>
+        <span class="badge">Available</span><br>
+        <button onclick="bookDoctor('Dr. Priya Sharma')">Book Appointment</button>
+    </div>
+
+    <div class="glass-card">
+        <h3>Dr. Meera Nair</h3>
+        <p>PCOS Specialist</p>
+        <span class="badge">Available</span><br>
+        <button onclick="bookDoctor('Dr. Meera Nair')">Book Appointment</button>
+    </div>
+
+    <h3>Your Appointments</h3>
+    <div id="appointmentList"></div>
+</section>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

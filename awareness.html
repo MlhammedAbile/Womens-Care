@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <title>Health Awareness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🌸 WomenCare</h2>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <ul id="navLinks">
+        <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+        <li><a href="about.html" onclick="closeMenu()">About</a></li>
+        <li><a href="awareness.html" onclick="closeMenu()">Awareness</a></li>
+        <li><a href="doctors.html" onclick="closeMenu()">Doctors</a></li>
+       <li><a href="contact.php" onclick="closeMenu()">Contact</a></li>
+        <li><a href="faq.html" onclick="closeMenu()">FAQ</a></li>
+    </ul>
+</nav>
+<button onclick="goBack()">⬅ Go Back</button>
+<section class="section">
+    <h2>Health Topics</h2>
+
+    <div class="topic" onclick="toggleTopic(this)">
+        <h3>Menstrual Health</h3>
+        <p class="hidden">Maintain hygiene and track cycles properly.</p>
+    </div>
+
+    <div class="topic" onclick="toggleTopic(this)">
+        <h3>Breast Cancer Awareness</h3>
+        <p class="hidden">Early detection saves lives.</p>
+    </div>
+    <div class="glass-card">
+    <h3>Daily Health Tip</h3>
+    <p id="healthTip"></p>
+    <button onclick="generateTip()">Generate Tip</button>
+</div>
+
+    <hr>
+
+    <h2>🌸 Period Tracker</h2>
+
+    <input type="date" id="lastPeriod">
+    <input type="number" id="cycleLength" placeholder="Cycle Length (28)">
+    <button onclick="calculateNextPeriod()">Calculate</button>
+
+    <p id="result"></p>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
